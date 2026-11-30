@@ -59,7 +59,13 @@
     ".": {
       "release-type": "python",
       "package-name": "erpnext_price_estimation",
-      "changelog-path": "CHANGELOG.md"
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [
+        {
+          "type": "generic",
+          "path": "erpnext_price_estimation/__init__.py"
+        }
+      ]
     }
   }
 }
