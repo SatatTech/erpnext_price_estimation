@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/SatatTech/erpnext_price_estimation/compare/v0.1.0...v0.1.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* keep __version__ in step with each release ([#10](https://github.com/SatatTech/erpnext_price_estimation/issues/10)) ([96156d2](https://github.com/SatatTech/erpnext_price_estimation/commit/96156d28de09b37b0fef366235a93c3238c9ac6d))
+
 ## [0.1.0](https://github.com/SatatTech/erpnext_price_estimation/compare/v0.1.0-rc.1...v0.1.0) (2026-11-22)
 
 
